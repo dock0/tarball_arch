@@ -1,2 +1,1 @@
-Server = https://mirrors.kernel.org/archlinux/$repo/os/$arch
-
+Server = https://fastly.mirror.pkgbuild.com/$repo/os/$arch
